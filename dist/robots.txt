@@ -1,0 +1,19 @@
+User-agent: Googlebot
+Disallow: /cdn-cgi/
+Allow: /
+Crawl-delay: 2
+
+User-agent: Bingbot
+Disallow: /cdn-cgi/
+Allow: /
+Crawl-delay: 2
+
+User-agent: AhrefsBot
+Disallow: /cdn-cgi/
+Allow: /
+Crawl-delay: 2
+
+User-agent: *
+Allow: /
+Crawl-delay: 10
+Sitemap: https://razactoure.fr/sitemap-index.xml
