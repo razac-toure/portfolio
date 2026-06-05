@@ -134,10 +134,9 @@ even if the original value is `falsy`.
 
 ```js
 async function fetchBlogs() {
-  const response = await fetch("https://www.saeloun.com/blogs");
-  const blogs = await response.json();
+  const blogs = [];
   const defaultThumbnail =
-    "https://www.saeloun.com/images/default-thumbnail.jpg";
+    "https://razactoure.fr/_astro/avatar.h5d8Fm7O.webp";
 
   return blogs.map((blog) => {
     return {
