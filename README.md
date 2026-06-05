@@ -1,75 +1,79 @@
 # Portfolio Website
 
-Hey there! Welcome to my portfolio website repository. I'm Sanjib Roy, an **Experienced Full Stack Software Developer** skilled in **JavaScript**, **React.js**, **Next.js**, **Node.js**, **TypeScript**, **Electron.js**, **MongoDB**, **Ruby**, **Ruby on Rails**, and **PostgreSQL**, with over **4 years of remote work experience**. This portfolio is my digital space to share my **blogs**, **projects**, and my evolving journey through the fascinating world of **software development**.
+This repository is the personal portfolio website of **Abdoul Razac TOURE**, a Fullstack and Mobile Engineer with 9 years of experience building web, mobile, and cloud-native applications.
 
+The site showcases:
 
-[![Netlify Status](https://api.netlify.com/api/v1/badges/10743dcd-2b00-4ac4-ba4e-22d3c31a07ad/deploy-status)](https://app.netlify.com/sites/sanjib-roy/deploys)
+- Profile and experience history
+- Projects and technical work
+- Blog posts and articles
+- Contact details and resume access
 
 ## 🛠️ Technologies used
 
-- ⚡️ Astro.js (^4.10.1)
-- 🔥 React.js
+- ⚡️ Astro 4.10.1
+- 🔥 React 18
 - 🎨 Tailwind CSS
 - 🔍 TypeScript
+- 🧩 Vite
+- 🐳 Docker-friendly build tooling
 
 ## Installation
 
-Want to check out the project on your own machine? Here's how you can get started:
+To run the project locally:
 
-1. Clone the repository
+1. Clone the repository:
 ```bash
-git clone git@github.com:sanjibroy360/portfolio-sanjib.git
+git clone https://github.com/razac-toure/portfolio.git
 ```
 
-2. Go to the project directory:
-
+2. Change into the project folder:
 ```bash
-cd sanjib-roy-developer-portfolio
+cd portfolio
 ```
 
-3. Install Packages
+3. Install dependencies:
 ```bash
-yarn install
+npm install
 ```
 
-4.  Then, you can run it locally in development mode
+4. Start the development server:
 ```bash
-yarn dev
+npm run dev
 ```
 
-#### *Troubleshooting: Could not load the "sharp" module using the darwin-arm64 runtime
+5. Build the production site:
+```bash
+npm run build
+```
 
-If you encounter the error message "Could not load the 'sharp' module using the darwin-arm64 runtime," follow these steps to resolve the issue:
+6. Preview the built site locally:
+```bash
+npm run preview
+```
 
-#### Possible Solution:
+## Project structure
 
-- **Ensure optional dependencies can be installed:**
-    - Ensure optional dependencies can be installed:
+- `src/pages` — site routes and pages
+- `src/components` — UI components and sections
+- `src/config.ts` — content configuration for the portfolio
+- `content/posts` — markdown blog posts
+- `public` — static assets and images
 
-      - Using npm:
+## Notes
 
-      ```bash
-       npm install --include=optional sharp
-      ```
-      - Using yarn:
-
-      ```bash
-      yarn add sharp --ignore-engines
-      ```
+- The build command runs `astro check` before `astro build`
+- The project currently uses `npm`
 
 ## Contribution
-Your contributions are welcome! Whether you'd like to fork this repository, open issues, or submit pull requests, I'm eager to collaborate and improve my portfolio. I appreciate your suggestions for enhancing this project and contributing to the developer community's knowledge sharing.
-## Connect with Me
-I'd love to connect with you! You can find me on:
+Contributions are welcome. If you want to suggest improvements or fix bugs, feel free to open an issue or submit a pull request.
 
-- GitHub: [sanjibroy360](https://github.com/sanjibroy360) <br/>
-- LinkedIn: [Sanjib Roy](https://www.linkedin.com/in/sanjibroy360/) <br/>
-- Twitter: [@sanjibroy](https://x.com/sanjibroy360) <br/>
-- Website: [sanjibroy.com](https://sanjibroy.com/) <br/>
-- Email: [sanjibroy.dev@gmail.com](mailto:sanjibroy.dev@gmail.com) <br/>
+## Connect with Me
+- GitHub: [razac-toure](https://github.com/razac-toure)
+- LinkedIn: [toure-razac](https://www.linkedin.com/in/toure-razac)
+- Website: [razactoure.fr](https://razactoure.fr)
+- Email: [rt@razactoure.fr](mailto:rt@razactoure.fr)
 
 ## License
 
-Feel free to use this repository for learning and personal purposes. If you decide to publish it online, please ensure to include a mandatory attribution link to [sanjibroy.com](https://sanjibroy.com/).
-For more details, view the [MIT License](https://github.com/sanjibroy360/sanjib-roy-developer-portfolio/blob/master/LICENSE).
-
+This project is licensed under the MIT License. See the `LICENSE` file for details.
